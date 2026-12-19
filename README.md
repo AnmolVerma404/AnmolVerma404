@@ -44,7 +44,7 @@ identity:
 
 active_focus:
   - "Agentic AI DevTools & MCP Servers (OpenIn, AgentPulse)"
-  - "Open Source Engineering (WordPress Gutenberg, Playground, GoDAM)"
+  - "Open Source Engineering (WordPress Gutenberg & Playground)"
   - "Systems Design, Microservices, DevOps & Full-Stack Web"
 
 core_languages: ["TypeScript", "Rust", "C++", "PHP", "Python", "JavaScript"]
@@ -144,8 +144,6 @@ status:         "ONLINE — Shipping clean systems & open-source PRs"
 | :--- | :--- | :--- |
 | [**`WordPress/gutenberg`**](https://github.com/WordPress/gutenberg/pulls?q=is%3Apr+author%3AAnmolVerma404) | `WordPress Core` | Core Block Editor, TanStack Router memory-leak fix, `updateBlock` safeguards, `wp_register_block_template`, DataViews &amp; E2E utilities |
 | [**`WordPress/wordpress-playground`**](https://github.com/WordPress/wordpress-playground/pulls?q=is%3Apr+author%3AAnmolVerma404) | `PHP-WASM` | Sandboxed PHP-WASM subprocess handling, OpenSSL runtime defaults, Blueprint Editor UX &amp; Remote iframe fixes |
-| [**`rtCamp/godam`**](https://github.com/rtCamp/godam/pulls?q=is%3Apr+author%3AAnmolVerma404) | `Video Platform` | VideoEditor UI improvements, Autoplay Video Block features &amp; unsupported media error handling |
-| [**`rtCamp/frappe-sendgrid-event`**](https://github.com/rtCamp/frappe-sendgrid-event/pulls?q=is%3Apr+author%3AAnmolVerma404) | `Python / Frappe` | SendGrid webhook event handling &amp; Email Account API fixes |
 
 <img src="./assets/cyber-divider.svg" width="100%" alt="" />
 
