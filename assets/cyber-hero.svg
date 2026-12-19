@@ -1,0 +1,245 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Anmol Verma - Cyberpunk Developer Terminal Header">
+  <defs>
+    <!-- Base dark cyber gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#0a0e17"/>
+      <stop offset="100%" stop-color="#100a1c"/>
+    </linearGradient>
+
+    <!-- Ambient neon glow -->
+    <radialGradient id="cyanGlow" cx="22%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pinkGlow" cx="85%" cy="65%" r="45%">
+      <stop offset="0%" stop-color="#ff2a6d" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#ff2a6d" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Neon border gradient -->
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="50%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#ff2a6d"/>
+    </linearGradient>
+
+    <!-- Title text gradient -->
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#d1f7ff"/>
+      <stop offset="100%" stop-color="#00f0ff"/>
+    </linearGradient>
+
+    <!-- Scanline beam gradient -->
+    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00f0ff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Perspective cyber grid pattern -->
+    <pattern id="cyberGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#00f0ff" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+
+    <!-- Subtle CRT horizontal lines -->
+    <pattern id="crtLines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#000000" stroke-opacity="0.22" stroke-width="1"/>
+    </pattern>
+
+    <!-- Soft neon glow filter -->
+    <filter id="glowCyan" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glowPink" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="frameClip">
+      <polygon points="24,8 1176,8 1192,24 1192,276 1176,292 24,292 8,276 8,24"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Consolas', 'Courier New', monospace;
+    }
+    .sans {
+      font-family: 'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+    @keyframes blinkCursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes glitchPink {
+      0%, 92%, 100% { transform: translate(0, 0); opacity: 0.45; }
+      94% { transform: translate(4px, -1px); opacity: 0.85; }
+      96% { transform: translate(-3px, 1px); opacity: 0.7; }
+      98% { transform: translate(2px, 0); opacity: 0.5; }
+    }
+    @keyframes glitchCyan {
+      0%, 92%, 100% { transform: translate(0, 0); opacity: 0.45; }
+      93% { transform: translate(-4px, 1px); opacity: 0.85; }
+      95% { transform: translate(3px, -1px); opacity: 0.7; }
+      97% { transform: translate(-2px, 0); opacity: 0.5; }
+    }
+    @keyframes scanMove {
+      0% { transform: translateY(-40px); }
+      100% { transform: translateY(310px); }
+    }
+    @keyframes barPulse {
+      0%, 100% { opacity: 0.9; }
+      50% { opacity: 0.45; }
+    }
+    .dot-pulse { animation: pulseDot 1.8s ease-in-out infinite; }
+    .cursor-blink { animation: blinkCursor 1s step-end infinite; }
+    .glitch-pink { animation: glitchPink 5.5s infinite; }
+    .glitch-cyan { animation: glitchCyan 5.5s infinite; }
+    .scan-beam { animation: scanMove 6s linear infinite; }
+    .bar-pulse { animation: barPulse 3s ease-in-out infinite; }
+  </style>
+
+  <!-- Clipped Main Frame Background -->
+  <g clip-path="url(#frameClip)">
+    <rect x="8" y="8" width="1184" height="284" fill="url(#bgGrad)"/>
+    <rect x="8" y="8" width="1184" height="284" fill="url(#cyberGrid)"/>
+    <rect x="8" y="8" width="1184" height="284" fill="url(#cyanGlow)"/>
+    <rect x="8" y="8" width="1184" height="284" fill="url(#pinkGlow)"/>
+
+    <!-- Circuit decoration traces on right -->
+    <g stroke="#00f0ff" stroke-opacity="0.14" stroke-width="1.2" fill="none">
+      <path d="M 730 56 L 780 56 L 798 74 L 1164 74"/>
+      <path d="M 745 245 L 785 245 L 802 228 L 1164 228"/>
+      <circle cx="730" cy="56" r="3" fill="#00f0ff" fill-opacity="0.35"/>
+      <circle cx="745" cy="245" r="3" fill="#ff2a6d" fill-opacity="0.4"/>
+    </g>
+
+    <!-- Moving scanline beam -->
+    <rect class="scan-beam" x="8" y="0" width="1184" height="36" fill="url(#scanBeam)"/>
+
+    <!-- CRT scanlines overlay -->
+    <rect x="8" y="8" width="1184" height="284" fill="url(#crtLines)"/>
+
+    <!-- Top telemetry strip -->
+    <rect x="8" y="8" width="1184" height="38" fill="#0d1526" fill-opacity="0.88"/>
+    <line x1="8" y1="46" x2="1192" y2="46" stroke="#00f0ff" stroke-opacity="0.3" stroke-width="1"/>
+  </g>
+
+  <!-- Outer Chamfered Frame Border -->
+  <polygon points="24,8 1176,8 1192,24 1192,276 1176,292 24,292 8,276 8,24"
+           fill="none" stroke="url(#borderGrad)" stroke-width="1.8" stroke-opacity="0.85"/>
+
+  <!-- Glowing HUD Corner Brackets -->
+  <g fill="none" stroke-width="2.5" stroke-linecap="square">
+    <!-- Top-left -->
+    <polyline points="8,54 8,24 24,8 68,8" stroke="#00f0ff" filter="url(#glowCyan)"/>
+    <!-- Top-right -->
+    <polyline points="1132,8 1176,8 1192,24 1192,54" stroke="#ff2a6d" filter="url(#glowPink)"/>
+    <!-- Bottom-left -->
+    <polyline points="8,246 8,276 24,292 68,292" stroke="#00f0ff" filter="url(#glowCyan)"/>
+    <!-- Bottom-right -->
+    <polyline points="1132,292 1176,292 1192,276 1192,246" stroke="#ff2a6d" filter="url(#glowPink)"/>
+  </g>
+
+  <!-- Top Telemetry Bar Content -->
+  <circle cx="36" cy="27" r="5" fill="#ff2a6d"/>
+  <circle cx="54" cy="27" r="5" fill="#fcee0a"/>
+  <circle cx="72" cy="27" r="5" fill="#05ffa1"/>
+
+  <text x="96" y="31" class="mono" font-size="12.5" fill="#94a3b8" letter-spacing="1.2">
+    CYBERDECK://NODE-404  <tspan fill="#334155">|</tspan>  <tspan fill="#00f0ff">ANMOLVERMA404</tspan>  <tspan fill="#334155">|</tspan>  SYS.VER 2.6
+  </text>
+
+  <!-- Right Status Indicator -->
+  <circle class="dot-pulse" cx="1055" cy="27" r="4.5" fill="#05ffa1" filter="url(#glowCyan)"/>
+  <text x="1068" y="31" class="mono" font-size="12" font-weight="700" fill="#05ffa1" letter-spacing="1.4">
+    UPLINK ONLINE
+  </text>
+
+  <!-- Left Main Identity Block -->
+  <text x="48" y="88" class="mono" font-size="13" font-weight="600" fill="#ff2a6d" letter-spacing="2.8">
+    // INITIALIZING DEVELOPER INTERFACE
+  </text>
+
+  <!-- Chromatic Glitch Under-layers for Name -->
+  <text x="46" y="152" class="mono glitch-cyan" font-size="56" font-weight="800" fill="#00f0ff" letter-spacing="3">
+    ANMOL VERMA
+  </text>
+  <text x="50" y="152" class="mono glitch-pink" font-size="56" font-weight="800" fill="#ff2a6d" letter-spacing="3">
+    ANMOL VERMA
+  </text>
+  <!-- Crisp Foreground Name -->
+  <text x="48" y="152" class="mono" font-size="56" font-weight="800" fill="url(#titleGrad)" letter-spacing="3">
+    ANMOL VERMA
+  </text>
+
+  <!-- Subtitle Tagline -->
+  <text x="48" y="188" class="mono" font-size="16" font-weight="600" fill="#e2f1ff" letter-spacing="0.8">
+    <tspan fill="#00f0ff">SOFTWARE ENGINEER</tspan>
+    <tspan fill="#ff2a6d"> @rtCamp</tspan>
+    <tspan fill="#475569">  ::  </tspan>
+    <tspan fill="#fcee0a">OPEN SOURCE</tspan>
+    <tspan fill="#475569">  ::  </tspan>
+    <tspan fill="#05ffa1">AGENTIC AI</tspan>
+  </text>
+
+  <!-- Accent Neon Bar -->
+  <rect class="bar-pulse" x="48" y="206" width="180" height="3" rx="1.5" fill="#00f0ff" filter="url(#glowCyan)"/>
+  <rect x="234" y="206" width="52" height="3" rx="1.5" fill="#ff2a6d"/>
+  <rect x="292" y="206" width="18" height="3" rx="1.5" fill="#fcee0a"/>
+
+  <!-- Interactive-style Terminal Prompt Line -->
+  <rect x="48" y="228" width="716" height="38" rx="6" fill="#060a14" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="64" y="251" class="mono" font-size="13" fill="#cbd5e1">
+    <tspan fill="#05ffa1" font-weight="700">anmol@node-404</tspan><tspan fill="#64748b">:</tspan><tspan fill="#00f0ff">~/craft</tspan><tspan fill="#ff2a6d">$ </tspan><tspan fill="#e2f1ff">ship --stack "TS · Rust · C++ · PHP · Python" --mode=cyber</tspan><tspan class="cursor-blink" fill="#00f0ff"> █</tspan>
+  </text>
+
+  <!-- Right Tactical Telemetry HUD Card -->
+  <g transform="translate(808, 72)">
+    <polygon points="14,0 348,0 348,176 334,190 0,190 0,14"
+             fill="#070c18" fill-opacity="0.92" stroke="#00f0ff" stroke-opacity="0.4" stroke-width="1.2"/>
+    <!-- Top HUD Strip -->
+    <polygon points="14,0 348,0 348,28 0,28 0,14" fill="#0f1b33" fill-opacity="0.9"/>
+    <line x1="0" y1="28" x2="348" y2="28" stroke="#00f0ff" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="16" y="19" class="mono" font-size="11.5" font-weight="700" fill="#00f0ff" letter-spacing="1.5">
+      SYS_DIAGNOSTICS // LIVE
+    </text>
+    <text x="334" y="19" class="mono" font-size="11" fill="#ff2a6d" text-anchor="end">
+      [0x194]
+    </text>
+
+    <!-- Key-Value Telemetry Rows -->
+    <text x="16" y="54" class="mono" font-size="12.5" fill="#64748b">HANDLE</text>
+    <text x="120" y="54" class="mono" font-size="12.5" font-weight="600" fill="#e2f1ff">@AnmolVerma404</text>
+
+    <text x="16" y="80" class="mono" font-size="12.5" fill="#64748b">SECTOR</text>
+    <text x="120" y="80" class="mono" font-size="12.5" fill="#d1f7ff">India // UTC+05:30</text>
+
+    <text x="16" y="106" class="mono" font-size="12.5" fill="#64748b">CORE_OSS</text>
+    <text x="120" y="106" class="mono" font-size="12.5" fill="#00f0ff">WP Gutenberg · Playground</text>
+
+    <text x="16" y="132" class="mono" font-size="12.5" fill="#64748b">BUILDING</text>
+    <text x="120" y="132" class="mono" font-size="12.5" fill="#ff2a6d">OpenIn (MCP) · AgentPulse</text>
+
+    <text x="16" y="158" class="mono" font-size="12.5" fill="#64748b">HONOR</text>
+    <text x="120" y="158" class="mono" font-size="12.5" fill="#fcee0a">SIH '22 National Finalist</text>
+
+    <!-- Bottom mini signal bars -->
+    <rect x="16" y="172" width="160" height="5" rx="2" fill="#1e293b"/>
+    <rect x="16" y="172" width="134" height="5" rx="2" fill="url(#borderGrad)"/>
+    <text x="334" y="178" class="mono" font-size="10.5" fill="#05ffa1" text-anchor="end">SIGNAL 99.4%</text>
+  </g>
+</svg>

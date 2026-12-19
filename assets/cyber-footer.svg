@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="End of Transmission - Node 404">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#0a0e17"/>
+      <stop offset="100%" stop-color="#11091d"/>
+    </linearGradient>
+    <linearGradient id="footerStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="50%" stop-color="#ff2a6d"/>
+      <stop offset="100%" stop-color="#fcee0a"/>
+    </linearGradient>
+    <pattern id="footerGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#00f0ff" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <clipPath id="footerClip">
+      <polygon points="20,6 1180,6 1194,20 1194,80 1180,94 20,94 6,80 6,20"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Consolas', 'Courier New', monospace;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes scan {
+      0% { transform: translateX(-300px); }
+      100% { transform: translateX(1250px); }
+    }
+    .blink { animation: blink 1s step-end infinite; }
+    .scan { animation: scan 5s linear infinite; }
+  </style>
+
+  <g clip-path="url(#footerClip)">
+    <rect x="6" y="6" width="1188" height="88" fill="url(#footerBg)"/>
+    <rect x="6" y="6" width="1188" height="88" fill="url(#footerGrid)"/>
+    <rect class="scan" x="0" y="6" width="240" height="3" fill="#00f0ff" fill-opacity="0.8"/>
+    <rect class="scan" x="0" y="91" width="240" height="3" fill="#ff2a6d" fill-opacity="0.8"/>
+  </g>
+
+  <polygon points="20,6 1180,6 1194,20 1194,80 1180,94 20,94 6,80 6,20"
+           fill="none" stroke="url(#footerStroke)" stroke-width="1.5" stroke-opacity="0.75"/>
+
+  <text x="600" y="45" class="mono" font-size="15" font-weight="700" fill="#e2f1ff" text-anchor="middle" letter-spacing="2.2">
+    <tspan fill="#00f0ff">[ EOF ]</tspan>  END OF TRANSMISSION  <tspan fill="#ff2a6d">//</tspan>  <tspan fill="#fcee0a">NODE::404</tspan>
+  </text>
+
+  <text x="600" y="71" class="mono" font-size="12.5" fill="#94a3b8" text-anchor="middle" letter-spacing="1.2">
+    anmol@node-404:~$ echo "Turning coffee into clean systems, open-source PRs, and agentic tools."
+    <tspan class="blink" fill="#05ffa1"> █</tspan>
+  </text>
+</svg>
