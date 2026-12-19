@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="1200" height="24" role="presentation">
+  <defs>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#00f0ff" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#ff2a6d" stop-opacity="0.95"/>
+      <stop offset="80%" stop-color="#00f0ff" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fcee0a" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fcee0a" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#fcee0a" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="neonLine" x="-10%" y="-200%" width="120%" height="500%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    @keyframes sweep {
+      0% { transform: translateX(-220px); }
+      100% { transform: translateX(1260px); }
+    }
+    .pulse { animation: sweep 3.8s linear infinite; }
+  </style>
+
+  <!-- Main horizontal trace -->
+  <rect x="0" y="11" width="1200" height="2" fill="url(#lineGrad)" filter="url(#neonLine)"/>
+  <!-- Animated data packet pulse -->
+  <rect class="pulse" x="0" y="10.5" width="160" height="3" rx="1.5" fill="url(#pulseGrad)"/>
+
+  <!-- Center cyber diamond node -->
+  <polygon points="600,4 608,12 600,20 592,12" fill="#0a0e17" stroke="#00f0ff" stroke-width="1.6"/>
+  <circle cx="600" cy="12" r="2.2" fill="#ff2a6d"/>
+  <!-- Flanking ticks -->
+  <polygon points="570,9 576,12 570,15" fill="#00f0ff" fill-opacity="0.85"/>
+  <polygon points="630,9 624,12 630,15" fill="#00f0ff" fill-opacity="0.85"/>
+</svg>
