@@ -7,7 +7,7 @@
 
 <!-- ANIMATED TERMINAL TYPING SUBTITLE -->
 <a href="https://anmolverma404.github.io/Personal-Portfolio-Website/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=00F0FF&background=0A0E1700&center=true&vCenter=true&width=760&height=42&lines=%3E+Software+Engineer+%40rtCamp+%7C+Building+at+Web+%26+Systems+Scale;%3E+Contributing+to+WordPress+Gutenberg+%26+Playground;%3E+Crafting+Agentic+AI+DevTools+%28OpenIn+%C2%B7+AgentPulse+%C2%B7+MCP%29;%3E+TypeScript+%C2%B7+Rust+%C2%B7+C%2B%2B+%C2%B7+PHP+%C2%B7+Python+%C2%B7+Kubernetes" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=00F0FF&background=0A0E1700&center=true&vCenter=true&width=760&height=42&lines=%3E+Software+Engineer+%40rtCamp+%7C+Building+at+Web+%26+Systems+Scale;%3E+Open+Source+Contributor+%7C+System+Design+%26+DevOps;%3E+Crafting+Agentic+AI+DevTools+%26+MCP+Workflows;%3E+TypeScript+%C2%B7+Rust+%C2%B7+C%2B%2B+%C2%B7+PHP+%C2%B7+Python+%C2%B7+Kubernetes" alt="Typing SVG" />
 </a>
 
 <!-- QUICK UPLINK & TELEMETRY PILLS -->
